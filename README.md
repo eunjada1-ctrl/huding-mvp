@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 지역별 K-뷰티 트렌드 정리본
 
-## Getting Started
+해외 바이어가 "이 지역에서 뜨는 브랜드를 추천해 달라"고 물었을 때, 30분 안에 근거 있는 추천을 보낼 수 있게 돕는 서비스예요.
 
-First, run the development server:
+K-뷰티 해외유통사의 해외영업 담당은 이런 질문을 자주 받아요. 그런데 제대로 답하려면 현지 판매 순위, 검색 관심도, 숏폼 반응을 따로따로 조사해야 해서 1~2일이 걸려요. 그래서 실제로는 조사를 건너뛰고, 회사 판매 기록 일부와 기억에 의존해 근거가 약한 추천을 보내게 돼요.
+
+이 서비스는 담당 지역의 현지 판매 채널 베스트셀러 순위, 검색 관심도, 숏폼 반응, 회사 판매 기록을 한데 모은 정리본을 만들어, 해외영업 담당이 바로 근거 있는 브랜드를 고를 수 있게 하는 것을 목표로 해요.
+
+- 배포 주소: https://huding-mvp.vercel.app
+
+## 기획 문서
+
+| 파일 | 내용 |
+|---|---|
+| [docs/01_market.md](docs/01_market.md) | 시장조사: 직접 경쟁, 간접 경쟁, 현상 유지와 사용자 불만 |
+| [docs/02_interview.md](docs/02_interview.md) | 문제 검증 인터뷰 질문지 (The Mom Test) |
+| [docs/03_domain-story.md](docs/03_domain-story.md) | 도메인 스토리: 지금 방식과 바뀐 방식 |
+| [docs/04_prd.md](docs/04_prd.md) | PRD 1페이지: 문제, 타겟, 핵심 흐름, 안 만들 것, 지표 |
+
+현재 기획 초안 단계예요. 인터뷰는 아직 1명(본인) 사례이고, 같은 일을 하는 동료들의 실제 사례를 모아 반영할 예정이에요.
+
+## 실행 방법
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+브라우저에서 http://localhost:3000 을 열면 화면을 볼 수 있어요.
